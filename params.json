@@ -1,0 +1,12 @@
+{
+    "SR": 16000,
+    "USER_PARAMS_PATH": "users.json",
+    "TEXT_SIM_THRESHOLD": 0.7,
+    "SPK_SIM_THRESHOLD": 0.7,
+    "SPOOF_THRESHOLD": 0.5,
+    "PROMPT_WORDS": [
+        "apple", "river", "planet", "yellow", "candle",
+        "forest", "stone", "window", "garden", "silver",
+        "ocean", "mountain", "sunrise", "purple", "mirror"
+    ]
+}

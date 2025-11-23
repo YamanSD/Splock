@@ -1,0 +1,13 @@
+numpy<2
+sounddevice
+soundfile
+torchaudio
+resemblyzer
+git+https://github.com/openai/whisper.git
+python-Levenshtein
+setuptools
+wordfreq
+huggingface_hub
+einops
+pyyaml
+transformers
